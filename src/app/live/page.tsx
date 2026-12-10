@@ -453,10 +453,10 @@ function LiveContent() {
           </aside>
         </div>
 
-        {/* 移动端呼出频道列表的悬浮按钮 */}
+        {/* 移动端呼出频道列表的悬浮按钮：bottom-20 是为了避开右下角 Netlify 角标（约 40px 高），不要改回 bottom-4 */}
         {!listOpen && channels.length > 0 && (
           <button
-            className="fixed bottom-4 right-4 z-30 flex items-center gap-1.5 rounded-full bg-accent px-4 py-2.5 text-sm text-on-accent shadow-lg lg:hidden"
+            className="fixed bottom-20 right-4 z-30 flex items-center gap-1.5 rounded-full bg-accent px-4 py-2.5 text-sm text-on-accent shadow-lg lg:hidden"
             onClick={() => setListOpen(true)}
           >
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
