@@ -1,23 +1,66 @@
 {
   "name": "LibreTV 源订阅",
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "sources": [
-    {"name": "魔都资源", "url": "https://caiji.moduapi.cc/api.php/provide/vod"},
-    {"name": "金鹰资源", "url": "http://jyzyapi.com/api.php/provide/vod"},
-    {"name": "非凡影视", "url": "http://ffzy5.tv/api.php/provide/vod"},
-    {"name": "豪华资源", "url": "https://hhzyapi.com/api.php/provide/vod"},
-    {"name": "红牛资源", "url": "https://www.hongniuzy2.com/api.php/provide/vod"},
-    {"name": "虎牙资源", "url": "https://www.huyaapi.com/api.php/provide/vod"},
-    {"name": "光速资源", "url": "https://api.guangsuapi.com/api.php/provide/vod"},
-    {"name": "电影天堂", "url": "http://caiji.dyttzyapi.com/api.php/provide/vod", "detail": "http://caiji.dyttzyapi.com"},
-    {"name": "量子资源", "url": "http://cj.lziapi.com/api.php/provide/vod"},
-    {"name": "360资源", "url": "https://360zy.com/api.php/provide/vod"}
+    {
+      "name": "魔都资源",
+      "url": "https://caiji.moduapi.cc/api.php/provide/vod"
+    },
+    {
+      "name": "金鹰资源",
+      "url": "http://jyzyapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "非凡影视",
+      "url": "http://ffzy5.tv/api.php/provide/vod"
+    },
+    {
+      "name": "豪华资源",
+      "url": "https://hhzyapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "红牛资源",
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod"
+    },
+    {
+      "name": "虎牙资源",
+      "url": "https://www.huyaapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "光速资源",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "电影天堂",
+      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "detail": "http://caiji.dyttzyapi.com"
+    },
+    {
+      "name": "量子资源",
+      "url": "http://cj.lziapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "360资源",
+      "url": "https://360zy.com/api.php/provide/vod"
+    }
   ],
   "liveSources": [
-    {"name": "中国频道", "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"},
-    {"name": "美国综合频道", "url": "https://iptv-org.github.io/iptv/countries/us.m3u"},
-    {"name": "全球电影频道", "url": "https://iptv-org.github.io/iptv/categories/movies.m3u"},
-    {"name": "全球纪录片频道", "url": "https://iptv-org.github.io/iptv/categories/documentary.m3u"}
+    {
+      "name": "中国频道",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
+    },
+    {
+      "name": "美国综合频道",
+      "url": "https://iptv-org.github.io/iptv/countries/us.m3u"
+    },
+    {
+      "name": "全球电影频道",
+      "url": "https://iptv-org.github.io/iptv/categories/movies.m3u"
+    },
+    {
+      "name": "全球纪录片频道",
+      "url": "https://iptv-org.github.io/iptv/categories/documentary.m3u"
+    }
   ]
 }
