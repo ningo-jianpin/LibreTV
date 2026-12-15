@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 源订阅",
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-15",
   "sources": [
     {
       "name": "魔都资源",
@@ -12,8 +12,8 @@
       "url": "http://jyzyapi.com/api.php/provide/vod"
     },
     {
-      "name": "非凡影视",
-      "url": "http://ffzy5.tv/api.php/provide/vod"
+      "name": "木吉资源",
+      "url": "https://mujiziyuan00.com/api.php/provide/vod"
     },
     {
       "name": "豪华资源",
