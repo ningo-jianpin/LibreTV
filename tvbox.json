@@ -93,6 +93,12 @@
   ],
   "lives": [
     {
+      "name": "央视直播（每日实测）",
+      "type": 0,
+      "url": "https://gcore.jsdelivr.net/gh/amygoTV/MyTV@master/TVLives_v2.m3u",
+      "playerType": 1
+    },
+    {
       "name": "中国频道",
       "type": 0,
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
