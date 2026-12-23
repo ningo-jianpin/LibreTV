@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 源订阅",
   "version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-23",
   "sources": [
     {
       "name": "魔都资源",
@@ -46,6 +46,10 @@
     }
   ],
   "liveSources": [
+    {
+      "name": "央视卫视精选",
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u"
+    },
     {
       "name": "中国频道",
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
