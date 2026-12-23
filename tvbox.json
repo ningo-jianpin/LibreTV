@@ -93,12 +93,6 @@
   ],
   "lives": [
     {
-      "name": "央视卫视精选",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u",
-      "playerType": 1
-    },
-    {
       "name": "中国频道",
       "type": 0,
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
