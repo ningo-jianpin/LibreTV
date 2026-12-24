@@ -93,6 +93,13 @@
   ],
   "lives": [
     {
+      "name": "央视直播（APTV同源）",
+      "type": 0,
+      "url": "https://cdn.jsdmirror.com/gh/ningo-jianpin/LibreTV@main/cctv.m3u",
+      "playerType": 1,
+      "ua": "AptvPlayer-UA"
+    },
+    {
       "name": "央视直播（每日实测）",
       "type": 0,
       "url": "https://gcore.jsdelivr.net/gh/amygoTV/MyTV@master/TVLives_v2.m3u",
